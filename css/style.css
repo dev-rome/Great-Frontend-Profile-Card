@@ -51,6 +51,7 @@ ul {
   justify-content: center;
   align-items: center;
   min-height: 100dvh;
+  padding-inline: 1rem;
 }
 
 .card {
@@ -117,6 +118,7 @@ ul {
   border: none;
   border-radius: 0.3rem;
   font-weight: 500;
+  font: inherit;
 }
 
 .card__footer ul {
@@ -125,7 +127,7 @@ ul {
   gap: 1.5rem;
 }
 
-.card__footer ul li {
+.card__footer ul li a {
   font-size: 1.25rem;
   color: var(--indigo-700);
 }
