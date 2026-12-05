@@ -117,8 +117,8 @@ ul {
   color: var(--white);
   border: none;
   border-radius: 0.3rem;
-  font-weight: 500;
   font: inherit;
+  font-weight: 500;
 }
 
 .card__footer ul {
