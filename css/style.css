@@ -1,0 +1,137 @@
+:root {
+  /* Colors */
+  --white: #ffffff;
+  --indigo-700: #4338ca;
+  --neutral-900: #171717;
+  --neutral-600: #525252;
+  --gradient: linear-gradient(135deg, #f9fafb, #d2d6db);
+
+  /* Typography */
+  --text-sm: 0.875rem;
+  --leading-sm: 1.25rem;
+  --text-base: 1rem;
+  --leading-base: 1.5rem;
+  --text-xl: 1.25rem;
+  --leading-xl: 1.75rem;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  background: var(--gradient) no-repeat;
+  font-family: "Noto Sans", sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  text-align: center;
+  background: var(--white);
+  max-width: 340px;
+  width: 100%;
+  padding: 1.5rem 1rem;
+  border-radius: 0.5rem;
+  box-shadow:
+    0 1px 3px 0 rgba(0, 0, 0, 0.1),
+    0 1px 2px 0px rgba(0, 0, 0, 0.06);
+}
+
+.card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card__header img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.card__header-title h1 {
+  font-size: var(--text-xl);
+  font-weight: 500;
+  line-height: var(--leading-xl);
+  color: var(--neutral-900);
+}
+
+.card__header-title p {
+  font-size: var(--text-sm);
+  font-weight: 400;
+  line-height: var(--leading-sm);
+  color: var(--neutral-600);
+}
+
+.card__header-description {
+  font-weight: 400;
+  line-height: var(--leading-base);
+  color: var(--neutral-600);
+}
+
+.card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.card__footer button {
+  display: block;
+  padding-block: 0.625rem;
+  background: var(--indigo-700);
+  color: var(--white);
+  border: none;
+  border-radius: 0.3rem;
+  font-weight: 500;
+}
+
+.card__footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.card__footer ul li {
+  font-size: 1.25rem;
+  color: var(--indigo-700);
+}
+
+@media (hover: hover) {
+  .card__footer button:hover {
+    cursor: pointer;
+  }
+}
