@@ -110,7 +110,7 @@ ul {
   width: 100%;
 }
 
-.card__footer button {
+.card__footer-contact {
   display: block;
   padding-block: 0.625rem;
   background: var(--indigo-700);
@@ -133,7 +133,7 @@ ul {
 }
 
 @media (hover: hover) {
-  .card__footer button:hover {
+  .card__footer-contact:hover {
     cursor: pointer;
   }
 }
